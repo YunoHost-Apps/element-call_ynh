@@ -7,7 +7,7 @@ name = "Element-Call"
 description.en = "Group calls powered by Matrix"
 description.fr = "Appels de groupe alimentés par Matrix"
 
-version = "0.29.0~ynh1"
+version = "0.30.1~ynh1"
 
 maintainers = []
 
@@ -50,8 +50,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/element-hq/element-call/releases/download/v0.29.0/element-call-0.29.0.tar.gz"
-    sha256 = "58c2b5ad4b5e4e770b8fbcfbae231c06cb23566bbea2d83a0ccb48a64cfadb00"
+    url = "https://github.com/element-hq/element-call/releases/download/v0.30.1/element-call-0.30.1.tar.gz"
+    sha256 = "c35b41326014170c30ee13110267414d94cb95dd95a5b84105294f47b7913b33"
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset = "element-call-\\d+(\\.\\d+){2}\\.tar\\.gz"
 
